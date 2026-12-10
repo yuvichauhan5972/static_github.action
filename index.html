@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A sample portfolio deployed automatically with GitHub Actions.">
+  <title>Fresh CI/CD Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">LaunchPad<span>.</span></a>
+    <nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">AUTOMATED DEPLOYMENT DEMO</p>
+      <h1>Build it.<br><span>Ship it.</span></h1>
+      <p class="intro">A fresh static website deployed to an Ubuntu EC2 server by GitHub Actions.</p>
+      <a class="cta" href="#projects">Explore the project</a>
+    </section>
+    <section id="about" class="section">
+      <p class="eyebrow">01 / ABOUT</p><h2>Simple code, automated delivery.</h2>
+      <p>Push a change to the main branch and the workflow builds the deployment environment and publishes this website through Nginx.</p>
+    </section>
+    <section id="projects" class="section cards">
+      <article><span>01</span><h3>Version control</h3><p>Git and GitHub keep every change tracked.</p></article>
+      <article><span>02</span><h3>Automation</h3><p>GitHub Actions runs the deployment workflow.</p></article>
+      <article><span>03</span><h3>Hosting</h3><p>Ubuntu EC2 and Nginx serve the website.</p></article>
+    </section>
+    <section id="contact" class="section contact"><p class="eyebrow">02 / STATUS</p><h2>Deployment pipeline ready.</h2><p>Edit this page, commit, and push to <code>main</code> to trigger a new deployment.</p></section>
+  </main>
+  <footer>Fresh CI/CD Portfolio · HTML, CSS, JavaScript · GitHub Actions</footer>
+  <script src="script.js"></script>
+</body>
+</html>
